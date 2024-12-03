@@ -14,6 +14,7 @@ body {
     padding: 20px;
 }
 
+/* Header Styling */
 header {
     text-align: center;
     background-color: #007bff;
@@ -21,16 +22,21 @@ header {
     padding: 20px;
     border-radius: 8px;
     margin-bottom: 20px;
+    width: 100%;
 }
 
 h1 {
     font-size: 2.5rem;
     letter-spacing: 2px;
+    margin: 0;  /* Ensure title isn't spaced unnecessarily */
 }
 
 /* Main Content Section */
 section {
     margin-bottom: 40px;
+    max-width: 1200px; /* Maximum width to control content flow */
+    margin-left: auto;
+    margin-right: auto; /* Center content */
 }
 
 h2 {
@@ -78,6 +84,31 @@ a:hover {
     text-decoration: underline;
 }
 
+.legend-item rect {
+    stroke-width: 1;
+    stroke: #000;
+}
+
+/* Chart Container Styling */
+#chart-container {
+    margin: 0 auto; /* Center the chart container */
+    padding: 20px;
+    max-width: 1200px; /* Limit width to maintain good spacing */
+    margin-top: 30px;
+}
+
+/* Chart Title */
+#chart-container svg {
+    margin-bottom: 40px;
+}
+
+#chart-container h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
 /* Responsive Design */
 @media screen and (max-width: 768px) {
     header {
@@ -99,6 +130,15 @@ a:hover {
     ul li {
         font-size: 0.95rem;
     }
+
+    #chart-container {
+        padding: 10px;
+    }
+
+    /* Adjust chart title for small screens */
+    #chart-container h2 {
+        font-size: 1.5rem;
+    }
 }
 
 /* Footer Styling */
@@ -110,4 +150,3 @@ footer {
     color: #fff;
     border-radius: 8px;
 }
-

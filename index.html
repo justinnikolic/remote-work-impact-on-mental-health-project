@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Remote Work Impact on Stress and Mental Health</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
 </head>
 <body>
 
@@ -39,6 +40,24 @@
         </ul>
     </section>
 
+    <section id="visualization">
+        <h2>Stress Level by Industry and Work Location</h2>
+        <p>
+            To get our analysis started we decided to see how stress levels were distributed among employees within certain 
+            work locations for each industry. The stacked bar plot belpw shows the count of employees for each industry based 
+            on their work location.
+        </p>
+        <div id="chart-container"></div>
+        <p>
+            This chart helps us start thinking about questions like "Do remote workers experience more stress than hybrid or onsite workers?"
+            or "Are certain industries more likely to have high stress among workeres in differnt work locations?". From this chart it seems
+            that there are some general trends in the data regarding remote work. The data seems to suggest that remote work consistintly 
+            prodices higher(mostly medium to high) stress levels, especially in industires like IT and Healthcare where collaboration or
+            other face-to-face interactions may be highly dependent.
+
+        </p>
+    </section>
+
     <section id="references">
         <h2>References</h2>
         <ul>
@@ -47,6 +66,7 @@
         </ul>
     </section>
 
+    <script src="d3visualization.js"></script>
+
 </body>
 </html>
-

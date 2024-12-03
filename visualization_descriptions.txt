@@ -1,3 +1,24 @@
 write a paragraph for each data visualizations. 
 Explain what are the marks and channels for the visualization? 
 What are the tasks for the visualizations?
+
+For the D3 stacked bar plot to show Stress Level by Industry and Work Location, 
+the different marks for this chart are the areas of the rectagles(bars) and the different 
+channels are the x, y positions of the bars, the length or each bar and its segments, 
+and the colors of each segment. The area of the bars represent the count of employees
+that work in a specific work location and stress level by industry. The x, y position 
+is used to indicate what industry is being refered to as well as the count of employees 
+from the height. The lenght of each segment is how we see the amount of emplyees per 
+segment by taking the y position of the start and end of the segment we see the count of 
+employees that is there. Color is used to identify the different stress levels with the 
+darker blue value representing high, the less dark blue for medium, and teh lightest contrast 
+blue for low. These colors were chosen to not be too vibrant and contrast against each other 
+but still have enough contrast that they are distinguishable.
+
+The task of the D3 staked bar plot is to allow comparison between stree levels and work location 
+across different industries. By positioning teh industries together in one chart one can 
+easily compare how different industries fare in terms of stress levels. The stacked bars 
+show us how stress levels were distributed within each work location for each industry 
+allowing us to amalyse is there may be certain work locations that have emplyees experienceing 
+high stress. Also the stacked bars can make it easier to sense teh proportion of emplyees 
+that experience certain stress levels withing each work location and industry.
