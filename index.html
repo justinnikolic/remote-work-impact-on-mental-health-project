@@ -40,11 +40,11 @@
         </ul>
     </section>
 
-    <section id="visualizationD3">
+    <section id="visualization">
         <h2>Stress Level by Industry and Work Location</h2>
         <p>
             To get our analysis started we decided to see how stress levels were distributed among employees within certain 
-            work locations for each industry. The stacked bar plot below shows the count of employees for each industry based 
+            work locations for each industry. The stacked bar plot belpw shows the count of employees for each industry based 
             on their work location.
         </p>
         <div id="chart-container"></div>
@@ -58,32 +58,56 @@
         </p>
     </section>
 
-    <section id="boxplots">
-        <h2>Impact of Access to Mental Health Resources on Stress and Work Hours Across Industries</h2>
-        <p>
-            We decided to explore how hours worked and access to mental health resources affect stress levels. The box plots 
-        below show the distribution of hours worked for each stress level, filtered by whether employees have access to mental 
-        health resources. This analysis aims to provide insight into the impact of mental health resources on stress levels, based 
-        on hours worked per week. It will help us observe trends and identify any potential patterns in how mental health resources 
-        influence employee workload.
+    <script src="d3visualization.js"></script>
 
-        </p>
-        <div class="image">
-            <img src="BoxPlots.png" alt="Impact of Access to Mental Health Resources" />
-        </div>
+    <section id="scatter-visualization">
+        <h2>Work-Life Balance Ratings by Industry for Selected Age Groups </h2>
         <p>
-            The box plots reveal that stress levels have a more visible effect on hours worked than access to mental health 
-        resources, with higher stress levels typically correlating with more hours worked across all industries. In most industries, 
-        the availability of mental health resources does not drastically alter the hours worked, but it does have a slight impact 
-        in certain categories. For example, industries like manufacturing and consulting show that mental health resources help 
-        reduce work hours, particularly for medium and high stress levels. IT and finance industries exhibit more noticeable 
-        changes in hours worked when resources are available, especially in medium stress situations. Overall, the plots indicate 
-        that while mental health resources do not lead to a dramatic reduction in hours worked across all industries, they can 
-        contribute to slightly fewer hours worked, particularly in medium and high stress environments.
-
+            The Work-Life Balance Ratings by Industry for Selected Age Groups visualization provides a detailed view of how work-life 
+            balance ratings vary across industries for different age groups. Each bar represents the average work-life balance rating 
+            reported by employees in a specific industry for the selected age group. This visualization allows users to explore differences
+             in perceived work-life balance among employees from diverse industries and age brackets.
         </p>
-    </section>    
-        
+        <div id="scatter-container"></div>
+
+        <script src="intandalt.js"></script>
+
+        <h3>How to Interact with the Visualization </h3>
+        <p>
+            To interact with the chart, use the dropdown menus labeled "Select Age Group"  and “Select Work Location” located beneath the chart.
+            Choose an age group (e.g., 25, 25-34, 45-54, etc.), and the chart will dynamically update to display the corresponding work-life 
+            balance ratings across industries for that age group. Choose a work location (e.g., Remote, Hybrid, Onsite) to refine the results 
+            further based on the chosen work setting. Hover over any bar to view the exact average work-life balance rating for that industry,
+            age group, and work location. This interactive feature provides deeper insights into the relationship between age, industry, 
+            work location, and employee satisfaction with their work-life balance.
+
+
+             
+            
+        </p>
+    </section>
+
+    <section id="stress-level-visualization">
+        <h2>Stress Levels Reported by Job Role</h2>
+        <p>
+            This visualization shows the count of reported stress levels (High, Medium, and Low) for each job role and provides insights into how stress levels vary by role.
+        </p>
+
+        <div id="job-role-stress-container"></div>
+
+        <script src="altair1.js"></script>
+
+        <p>
+            This chart encourages us to explore questions like, "Are certain job roles more prone to high stress levels than others?".
+            Initially, the plot suggests that some job roles may consistently experience higher stress levels, particularly in roles that demand significant responsibilities
+             or have tight deadlines. This insight can help employers identify patterns and consider targeted interventions to improve employee well-being.
+        </p>
+    </section>
+    
+
+
+    
+
     <section id="references">
         <h2>References</h2>
         <ul>
@@ -92,7 +116,6 @@
         </ul>
     </section>
 
-    <script src="d3visualization.js"></script>
-
+    
 </body>
 </html>
