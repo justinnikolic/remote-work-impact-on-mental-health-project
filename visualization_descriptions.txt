@@ -1,0 +1,3 @@
+write a paragraph for each data visualizations. 
+Explain what are the marks and channels for the visualization? 
+What are the tasks for the visualizations?
