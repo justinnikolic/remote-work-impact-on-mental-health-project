@@ -16,14 +16,38 @@
     <section id="introduction">
         <h2>Introduction to the Project</h2>
         <p>
-            The Effect of Remote Work on Stress and Mental Health is a research project that aims to explore the impact of various work environments—remote, hybrid, and in-person—on employee well-being. As remote and hybrid work setups have become more common, understanding their effects on stress levels, mental health conditions like anxiety and depression, and work-life balance is increasingly important. This study uses data from 5,000 employees across multiple industries to examine how work location affects employees' stress, mental health, and feelings of isolation. The findings will help inform both employees and employers about the challenges and benefits of different work arrangements, contributing to the broader conversation on the future of work.
+            The Effect of Remote Work on Stress and Mental Health is a research project that aims to explore 
+            the impact of various work environments—remote, hybrid, and in-person—on employee well-being. With 
+            remote and hybrid work setups becoming increasingly common, understanding their effects on stress levels, 
+            mental health conditions like anxiety and depression, and work-life balance is more important than ever. 
+            This study uses data from 5,000 employees across multiple industries to examine how work location affects 
+            employees' stress, mental health, and feelings of isolation. The findings will help inform both employees 
+            and employers about the challenges and benefits of different work arrangements, contributing to the broader 
+            conversation on the future of work.
+
+            Given the rise of remote work due to the COVID-19 pandemic and the shift towards hybrid work post-pandemic, 
+            this research provides timely insights into how these evolving work environments impact employee well-being, 
+            productivity, and overall mental health.
         </p>
     </section>
 
     <section id="dataset">
         <h2>Introduction to the Dataset</h2>
         <p>
-            The dataset for this project consists of 5,000 rows and 20 columns of data about employees' experiences with remote work, work-life balance, and mental health conditions. This dataset was sourced from Kaggle and provides valuable insights into how work location (remote, hybrid, in-person) influences stress, mental health conditions, and social isolation. The data includes various attributes such as age, gender, job role, industry, work location, stress level, and self-reported mental health conditions. This rich dataset will be used for statistical analysis, correlation studies, and visualizations to better understand the impact of remote work on employee well-being.
+            The dataset for this project consists of 5,000 rows and 20 columns of data about employees' experiences with remote 
+            work, work-life balance, and mental health conditions. This dataset was sourced from Kaggle and provides valuable 
+            insights into how work location (remote, hybrid, in-person) influences stress, mental health conditions, and social 
+            isolation. The data includes various attributes such as age, gender, job role, industry, work location, stress level, 
+            and self-reported mental health conditions.
+
+            While the data offers rich insights, it’s important to note that there may be limitations, including potential sampling 
+            bias or representativeness of certain industries. However, it provides a comprehensive look at how work location correlates 
+            with key aspects of mental health and stress.
+
+            This dataset will be used for statistical analysis, correlation studies, and visualizations to better understand the 
+            impact of remote work on employee well-being. If you'd like to explore the data further or download the dataset, you 
+            can find more details on
+            <a href="https://www.kaggle.com/datasets/waqi786/remote-work-and-mental-health" target="_blank">Kaggle</a>
         </p>
         <h3>Key Attributes in the Dataset</h3>
         <ul>
@@ -38,6 +62,11 @@
             <li><strong>Social_Isolation_Rating</strong>: Self-reported isolation rating (1-5 scale).</li>
             <li><strong>Satisfaction_with_Remote_Work</strong>: Satisfaction with remote work arrangements (Satisfied, Neutral, Unsatisfied).</li>
         </ul>
+
+        <p>
+            These attributes provide a comprehensive view of how work environments impact employees across various sectors, 
+            allowing us to analyze the correlation between work location, stress, and mental health.
+        </p>
     </section>
 
     <section id="visualization">
@@ -60,6 +89,35 @@
 
     <script src="d3visualization.js"></script>
 
+    <section id="boxplots">
+        <h2>Impact of Access to Mental Health Resources on Stress and Work Hours Across Industries</h2>
+        <p>
+            Next, we explore the relationship between hours worked and access to mental health resources. The box plots below 
+            show the distribution of hours worked for each stress level, filtered by whether employees have access to mental 
+            health resources. This analysis helps us examine whether access to mental health resources correlates with a 
+            reduction in work hours, especially under higher stress conditions. We can observe how different industries may 
+            respond differently based on their specific work culture and workload.
+
+        </p>
+        <div class="image">
+            <img src="BoxPlots.png" alt="Impact of Access to Mental Health Resources" />
+        </div>
+        <p>
+            The box plots reveal that stress levels have a stronger impact on hours worked than access to mental health 
+            resources, as higher stress levels typically correlate with more hours worked across all industries. However, in 
+            some industries like Manufacturing and Consulting, access to mental health resources seems to reduce work hours 
+            slightly, especially for medium and high stress levels. This suggests that mental health resources can help 
+            mitigate some of the negative effects of high stress, particularly in industries with higher job demands.
+
+        </p>
+        <p>
+            Industries such as IT and Finance also show noticeable changes in hours worked when resources are available, 
+            especially for medium stress levels. In these cases, mental health resources may play a crucial role in alleviating 
+            some of the pressure from work, but the effect is not as dramatic as seen in other industries.
+
+        </p>
+    </section>
+
     <section id="scatter-visualization">
         <h2>Work-Life Balance Ratings by Industry for Selected Age Groups </h2>
         <p>
@@ -80,9 +138,6 @@
             further based on the chosen work setting. Hover over any bar to view the exact average work-life balance rating for that industry,
             age group, and work location. This interactive feature provides deeper insights into the relationship between age, industry, 
             work location, and employee satisfaction with their work-life balance.
-
-
-             
             
         </p>
     </section>
@@ -104,9 +159,12 @@
         </p>
     </section>
     
-
-
-    
+    <section>
+        <h2> Summary and Future Directions</h2>
+        <p>
+            findings go here
+        </p>
+    </section>
 
     <section id="references">
         <h2>References</h2>
