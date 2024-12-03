@@ -22,3 +22,7 @@ show us how stress levels were distributed within each work location for each in
 allowing us to amalyse is there may be certain work locations that have emplyees experienceing 
 high stress. Also the stacked bars can make it easier to sense teh proportion of emplyees 
 that experience certain stress levels withing each work location and industry.
+
+The Stress Levels vs. Average Hours Worked Across Industries visualization uses lines to represent how average hours worked per week change with stress levels (Low, Medium, High) for each industry. The marks are the points on the lines, which show the average hours worked for a specific stress level. The channels used include the x-axis, which shows the stress levels, the y-axis for average hours worked, and color to distinguish each industry. Each line connects the points for an industry, making it easy to track trends in hours worked across stress levels.
+
+The purpose of this visualization is to allow comparisons across industries to see how stress impacts working hours. It highlights differences, like which industries have steeper increases in hours worked as stress levels rise. This helps in identifying patterns, such as industries where stress has a more significant effect on work hours, making it easier to analyze how stress levels correlate with workload demands.
