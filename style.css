@@ -28,7 +28,7 @@ header {
 h1 {
     font-size: 2.5rem;
     letter-spacing: 2px;
-    margin: 0;  /* Ensure title isn't spaced unnecessarily */
+    margin: 0;  
 }
 
 /* Main Content Section */
@@ -91,9 +91,9 @@ a:hover {
 
 /* Chart Container Styling */
 #chart-container {
-    margin: 0 auto; /* Center the chart container */
+    margin: 0 auto; 
     padding: 20px;
-    max-width: 1200px; /* Limit width to maintain good spacing */
+    max-width: 1200px; 
     margin-top: 30px;
 }
 
