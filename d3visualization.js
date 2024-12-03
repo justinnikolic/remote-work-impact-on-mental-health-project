@@ -1,6 +1,6 @@
-// Load the data from the CSV file
+
 d3.csv("Impact_of_Remote_Work_on_Mental_Health.csv").then(function(data) {
-    // Aggregate the data: Count stress levels by work location and industry
+    // Count stress levels by work location and industry
     const stressByIndustry = d3.rollups(
         data,
         v => d3.rollups(
@@ -12,15 +12,12 @@ d3.csv("Impact_of_Remote_Work_on_Mental_Health.csv").then(function(data) {
             }),
             d => d.Work_Location
         ),
-        d => d.Industry  // Group by industry
+        d => d.Industry  
     );
-
-    // Log the aggregated data to inspect
-    console.log("Aggregated Data by Industry: ", stressByIndustry);
 
     // Set up dimensions and margins for the chart
     const margin = { top: 30, right: 150, bottom: 80, left: 100 },
-          width = 1200 - margin.left - margin.right,  // Increased width to accommodate all industries
+          width = 1200 - margin.left - margin.right,  
           height = 400 - margin.top - margin.bottom;
 
     // Create the SVG container for the combined chart
@@ -33,14 +30,14 @@ d3.csv("Impact_of_Remote_Work_on_Mental_Health.csv").then(function(data) {
 
     // Set up the x scale to account for industry and work location
     const x0 = d3.scaleBand()
-      .domain(stressByIndustry.map(d => d[0]))  // Use all industries
+      .domain(stressByIndustry.map(d => d[0]))  
       .range([0, width])
-      .padding(0.2);  // Padding between industry groups
+      .padding(0.2);  
 
     const x1 = d3.scaleBand()
-      .domain(["Remote", "Hybrid", "Onsite"])  // Work locations
+      .domain(["Remote", "Hybrid", "Onsite"])
       .range([0, x0.bandwidth()])
-      .padding(0.05);  // Padding between bars in the same industry group
+      .padding(0.05); 
 
     const y = d3.scaleLinear()
       .domain([0, d3.max(stressByIndustry, d => d3.max(d[1], dd => dd[1].High + dd[1].Medium + dd[1].Low))])
@@ -57,20 +54,17 @@ d3.csv("Impact_of_Remote_Work_on_Mental_Health.csv").then(function(data) {
       .order(d3.stackOrderNone)
       .offset(d3.stackOffsetNone);
 
-    // We need to restructure the data to include the work location in the stacked data
+    // restructure the data to include the work location in the stacked data
     const stackedData = stressByIndustry.map(industryData => {
         return {
             industry: industryData[0],
             data: stack(
                 industryData[1].map(d => {
-                    return { ...d[1], Work_Location: d[0] };  // Add Work_Location to each data entry
+                    return { ...d[1], Work_Location: d[0] };  
                 })
             )
         };
     });
-
-    // Log the stacked data for inspection
-    console.log("Stacked Data for Combined Chart: ", stackedData);
 
     // Create the bars for each industry
     svg.selectAll(".industry")
