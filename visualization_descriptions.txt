@@ -2,6 +2,7 @@ write a paragraph for each data visualizations.
 Explain what are the marks and channels for the visualization? 
 What are the tasks for the visualizations?
 
+Stacked BarPlot:
 For the D3 stacked bar plot to show Stress Level by Industry and Work Location, 
 the different marks for this chart are the areas of the rectagles(bars) and the different 
 channels are the x, y positions of the bars, the length or each bar and its segments, 
@@ -23,19 +24,26 @@ allowing us to amalyse is there may be certain work locations that have emplyees
 high stress. Also the stacked bars can make it easier to sense teh proportion of emplyees 
 that experience certain stress levels withing each work location and industry.
 
-The Stress Levels vs. Average Hours Worked Across Industries visualization uses lines to represent how average hours worked per week change with stress levels (Low, Medium, High) for each industry. The marks are the points on the lines, which show the average hours worked for a specific stress level. The channels used include the x-axis, which shows the stress levels, the y-axis for average hours worked, and color to distinguish each industry. Each line connects the points for an industry, making it easy to track trends in hours worked across stress levels.
+LinePlot:
+The Stress Levels vs. Average Hours Worked Across Industries visualization uses lines to represent how average hours 
+worked per week change with stress levels (Low, Medium, High) for each industry. The marks are the points on the lines, 
+which show the average hours worked for a specific stress level. The channels used include the x-axis, which shows the stress 
+levels, the y-axis for average hours worked, and color to distinguish each industry. Each line connects the points for an 
+industry, making it easy to track trends in hours worked across stress levels.
 
-The purpose of this visualization is to allow comparisons across industries to see how stress impacts working hours. It highlights differences, like which industries have steeper increases in hours worked as stress levels rise. This helps in identifying patterns, such as industries where stress has a more significant effect on work hours, making it easier to analyze how stress levels correlate with workload demands.
+The purpose of this visualization is to allow comparisons across industries to see how stress impacts working hours. It 
+highlights differences, like which industries have steeper increases in hours worked as stress levels rise. This helps in 
+identifying patterns, such as industries where stress has a more significant effect on work hours, making it easier to analyze 
+how stress levels correlate with workload demands.
 
+HeatMap:
+Marks:
+Bars - Represent the correlation values for each variable with stress level.
+Text - Numerical labels on the bars display the exact correlation values.
 
-
-Work-Life Balance Ratings by Industry for Selected Age Groups
-
-The marks for this interactive visualization are areas of rectangles (stacked horizontal bars) to represent the average work-life balance ratings for each industry within a specific age group and work location. Channels are the X and Y positions, color, and interaction. X-axis represents the various industries, while y-axis shows us the average work life-balance rating. We use shades of blue to represent different ages with lighter shade of blue showing the age group of < 25 and darkest shade of blue, the age group of 55+. This visualization also has a dropdown selection which allows users to select their desired age group and work location.
-The tasks of this visualizations are to compare, filter, and identify trends. Users can easily see and compare average work-life balance rating across industries for the selected age group and work location. With this interactive tool, users can refine the data by age group and work location which is useful in exploring how different demographics and work setups affect work-life balance rating. Finally, we can identify which industries report better or worse work-life balance.
-
-Stress Levels Reported by Job Role
-
-The marks for this visualization are areas of rectangles (stacked horizontal bars) which represent the counts of stress levels. Different channels are X and Y positions of the bars, the length of each bar, colors of each stress categories, and orientation of the bars. Each bar on the x-axis shows the count of employees reporting a specific stress level. The stress levels (high, medium, low) are separated with different shades of blue. Darker shade of blue represents a higher stress level, while lighter shade a lower stress level. The bars are horizontally aligned, and y-axis represents various job roles. 
-The tasks of this visualization are to identify trends, make analysis, and compare. We can compare stress levels across different job roles and observe which job roles report the highest or lowest count of stress levels. This gives us insights into identifying job roles that have higher proportion of high or medium stress levels compared to low stress levels. Finally, we can make comparisons across different job roles which will help us understand which job roles might be associated with higher stress levels. We can identify if certain job roles consistently report lower or higher stress levels. 
-
+Channels:
+Length (Bar height) - Encodes the magnitude of the correlation (positive or negative).
+Color (Hue and Saturation) - Encodes the direction (positive or negative) and intensity of the correlation, with red tones for positive and blue tones for negative.
+Position (X-axis) - Encodes the categorical variables being analyzed (e.g., Social Isolation Rating, Hours Worked Per Week, etc.).
+Position (Y-axis) - Represents the correlation values quantitatively.
+Text (Labels on Bars) - Provides the exact correlation values for readability.
