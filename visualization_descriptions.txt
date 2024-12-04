@@ -1,3 +1,5 @@
+website: https://audreyromanik.github.io/remote-work-impact-on-mental-health-ds4200-project/
+
 write a paragraph for each data visualizations. 
 Explain what are the marks and channels for the visualization? 
 What are the tasks for the visualizations?
@@ -16,7 +18,7 @@ darker blue value representing high, the less dark blue for medium, and teh ligh
 blue for low. These colors were chosen to not be too vibrant and contrast against each other 
 but still have enough contrast that they are distinguishable.
 
-The task of the D3 staked bar plot is to allow comparison between stree levels and work location 
+The task of the D3 staked bar plot is to allow comparison between stress levels and work location 
 across different industries. By positioning teh industries together in one chart one can 
 easily compare how different industries fare in terms of stress levels. The stacked bars 
 show us how stress levels were distributed within each work location for each industry 
@@ -24,7 +26,7 @@ allowing us to amalyse is there may be certain work locations that have emplyees
 high stress. Also the stacked bars can make it easier to sense teh proportion of emplyees 
 that experience certain stress levels withing each work location and industry.
 
-LinePlot:
+LinePlot(not on website):
 The Stress Levels vs. Average Hours Worked Across Industries visualization uses lines to represent how average hours 
 worked per week change with stress levels (Low, Medium, High) for each industry. The marks are the points on the lines, 
 which show the average hours worked for a specific stress level. The channels used include the x-axis, which shows the stress 
@@ -37,6 +39,17 @@ identifying patterns, such as industries where stress has a more significant eff
 how stress levels correlate with workload demands.
 
 HeatMap:
+The data visualization reveals correlations between various workplace factors and stress levels, with 
+social isolation rating showing the highest positive correlation (0.031), suggesting that increased feelings of 
+isolation raise stress. Hours worked per week (0.017), age (0.015), and years of experience (0.012) also exhibit 
+minimal positive correlations, while work-life balance rating (0.007) and company support for remote work (-0.008) 
+have negligible impact, the latter slightly reducing stress. These findings imply that stress is only marginally 
+influenced by these variables, with social isolation being the most noteworthy. To address workplace stress, 
+employers can focus on reducing social isolation through team-building and inclusive activities, managing work hours 
+with flexible policies, and enhancing support for remote work. Future studies should include additional factors like 
+mental health support and conduct longitudinal analyses to better understand these relationships and develop 
+stronger interventions.
+
 Marks:
 Bars - Represent the correlation values for each variable with stress level.
 Text - Numerical labels on the bars display the exact correlation values.
@@ -47,3 +60,15 @@ Color (Hue and Saturation) - Encodes the direction (positive or negative) and in
 Position (X-axis) - Encodes the categorical variables being analyzed (e.g., Social Isolation Rating, Hours Worked Per Week, etc.).
 Position (Y-axis) - Represents the correlation values quantitatively.
 Text (Labels on Bars) - Provides the exact correlation values for readability.
+
+BoxPlots:
+The task of these box plots was mainly for comparison of the distribution of hours worked per week across different stress 
+levels(low, medium, high). Then to take those distributions and compare if there was access to mental health resources within 
+each stress level. It allows us to identify any trends where access to mental health resources seem to affect hours worked for 
+specific stress levels. We can look at the spread of teh distributions to see any patterns or outliers.
+
+The marks in this are the areas of the boxes, the  lines of the whiskers, any points that are outliers, and the lines in the 
+boxes which indicate median values. The channels are the position of each box on the x, y axis, the color of the boxes, and the length 
+of each box and whisker. The position on the x axis represent what stress level and the y axis represents the hours worked per week. 
+The color represents if the emplyees for teh box had access to mental health services, with the darker blue indicating "no" and the 
+lighter blue indicating "yes". The length of teh box and whiskers is used to represent the range and spread of the data.
