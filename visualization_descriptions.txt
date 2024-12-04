@@ -72,3 +72,14 @@ boxes which indicate median values. The channels are the position of each box on
 of each box and whisker. The position on the x axis represent what stress level and the y axis represents the hours worked per week. 
 The color represents if the emplyees for teh box had access to mental health services, with the darker blue indicating "no" and the 
 lighter blue indicating "yes". The length of teh box and whiskers is used to represent the range and spread of the data.
+
+
+Work-Life Balance Ratings by Industry for Selected Age Groups
+
+The marks for this interactive visualization are areas of rectangles (stacked horizontal bars) to represent the average work-life balance ratings for each industry within a specific age group and work location. Channels are the X and Y positions, color, and interaction. X-axis represents the various industries, while y-axis shows us the average work life-balance rating. We use shades of blue to represent different ages with lighter shade of blue showing the age group of < 25 and darkest shade of blue, the age group of 55+. This visualization also has a dropdown selection which allows users to select their desired age group and work location.
+The tasks of this visualizations are to compare, filter, and identify trends. Users can easily see and compare average work-life balance rating across industries for the selected age group and work location. With this interactive tool, users can refine the data by age group and work location which is useful in exploring how different demographics and work setups affect work-life balance rating. Finally, we can identify which industries report better or worse work-life balance.
+
+Stress Levels Reported by Job Role
+
+The marks for this visualization are areas of rectangles (stacked horizontal bars) which represent the counts of stress levels. Different channels are X and Y positions of the bars, the length of each bar, colors of each stress categories, and orientation of the bars. Each bar on the x-axis shows the count of employees reporting a specific stress level. The stress levels (high, medium, low) are separated with different shades of blue. Darker shade of blue represents a higher stress level, while lighter shade a lower stress level. The bars are horizontally aligned, and y-axis represents various job roles. 
+The tasks of this visualization are to identify trends, make analysis, and compare. We can compare stress levels across different job roles and observe which job roles report the highest or lowest count of stress levels. This gives us insights into identifying job roles that have higher proportion of high or medium stress levels compared to low stress levels. Finally, we can make comparisons across different job roles which will help us understand which job roles might be associated with higher stress levels. We can identify if certain job roles consistently report lower or higher stress levels. 
