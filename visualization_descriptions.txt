@@ -31,8 +31,20 @@ The purpose of this visualization is to allow comparisons across industries to s
 
 Work-Life Balance Ratings by Industry for Selected Age Groups
 
-The marks for this interactive visualization are areas of rectangles (stacked horizontal bars) to represent the average work-life balance ratings for each industry within a specific age group and work location. Channels are the X and Y positions, color, and interaction. X-axis represents the various industries, while y-axis shows us the average work life-balance rating. We use shades of blue to represent different ages with lighter shade of blue showing the age group of < 25 and darkest shade of blue, the age group of 55+. This visualization also has a dropdown selection which allows users to select their desired age group and work location.
-The tasks of this visualizations are to compare, filter, and identify trends. Users can easily see and compare average work-life balance rating across industries for the selected age group and work location. With this interactive tool, users can refine the data by age group and work location which is useful in exploring how different demographics and work setups affect work-life balance rating. Finally, we can identify which industries report better or worse work-life balance.
+The marks for this interactive visualization are areas of rectangles 
+(stacked horizontal bars) to represent the average work-life
+balance ratings for each industry within a specific age group and work location.
+Channels are the X and Y positions, color, and interaction.
+X-axis represents the various industries, while y-axis shows us the average work life-balance rating.
+We use shades of blue to represent different ages with lighter shade of blue showing the age group of < 25 
+and darkest shade of blue, the age group of 55+. This visualization also has a dropdown 
+selection which allows users to select their desired age group and work location.
+The tasks of this visualizations are to compare, filter, and identify trends.
+Users can easily see and compare average work-life balance rating across industries 
+for the selected age group and work location. 
+With this interactive tool, users can refine the data by age group and work location 
+which is useful in exploring how different demographics and work setups affect work-life balance rating.
+Finally, we can identify which industries report better or worse work-life balance.
 
 
 Stress Levels Reported by Job Role
